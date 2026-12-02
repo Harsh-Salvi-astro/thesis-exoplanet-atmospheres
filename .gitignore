@@ -3,7 +3,7 @@ data/*
 !data/README.md
 !data/corot7b/
 data/corot7b/*
-!data/corot7b/corot7b_transmission_noisy.dat
+!data/corot7b/corot7b_synthetic_spectrum.dat
 results/
 *.h5
 *.hdf5
