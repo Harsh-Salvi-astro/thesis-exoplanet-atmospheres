@@ -75,8 +75,9 @@ optical = pd.DataFrame({
 # Rp/Rs = 0.0492 +/- 0.0008 at 4.5um
 spitzer = pd.DataFrame({'wl': [4.5], 'depth': [0.0492**2], 'err': [2*0.0492*0.0008], 'id': [3]})
 
-# --- E. Southworth 2017 (The K-band Bridge) - ID: 4 ---
-# Rp/Rs = 0.0610 +/- 0.0075 at 2.15um
+# --- E. Southworth 2017 (K-band) - ID: 4 ---
+# Rp/Rs = 0.0610 +/- 0.0075 at 2.15um, from Table 5: r_b / r_A = 0.00473 / 0.0775.
+# The thesis used 0.0526 +/- 0.0039 here, which was an incorrect value.
 bridge = pd.DataFrame({'wl': [2.15], 'depth': [0.0610**2], 'err': [2*0.0610*0.0075], 'id': [4]})
 
 # --- F. TESS Broadband Point (Libby-Roberts 2022 Table 1) - ID: 5 ---
