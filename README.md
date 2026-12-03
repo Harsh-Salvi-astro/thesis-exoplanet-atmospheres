@@ -77,8 +77,9 @@ files in `taurex_params/`.
   The figures as printed in the thesis are in `plots/thesis_figures/`.
 
 ## Updates after submission
-(None yet. Any later change will be added as a new commit and described here.
-The tag `thesis-submission` always points to the submitted code.)
+- **GJ 1132 b K-band point corrected.** The thesis used 0.0526 +/- 0.0039 for the 2.15 um point, which was an incorrect value. `scripts/gj1132b/01_combine_data.py` now uses 0.0610 +/- 0.0075, derived from Southworth et al. (2017), Table 5 (r_b / r_A = 0.00473 / 0.0775).
+
+Any later change will be added as a new commit and described here. The tag `thesis-submission` always points to the submitted code.
 
 ## Licence
 MIT, see `LICENSE`. If you use the code, please cite the thesis or this
