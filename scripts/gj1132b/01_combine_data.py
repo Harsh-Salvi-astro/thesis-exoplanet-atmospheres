@@ -13,7 +13,7 @@ What it does
            32 lines are the description of the columns and are skipped)
      id 2  JWST, Bennett et al. (2025)
      id 3  Spitzer 4.5 micron point, Dittmann et al. (2017)
-     id 4  K-band 2.15 micron point, Southworth et al. (2017)
+     id 4  K-band point, Southworth et al. (2017)
      id 5  TESS point, Libby-Roberts et al. (2022) Table 1
    The Spitzer, K-band and TESS points were typed in by hand from the papers
    (planet-to-star radius ratio, squared, with its error propagated).
