@@ -77,7 +77,7 @@ files in `taurex_params/`.
   The figures as printed in the thesis are in `plots/thesis_figures/`.
 
 ## Updates after submission
-- **GJ 1132 b K-band point corrected.** The thesis used 0.0526 +/- 0.0039 for the 2.15 um point, which was an incorrect value. `scripts/gj1132b/01_combine_data.py` now uses 0.0610 +/- 0.0075, derived from Southworth et al. (2017), Table 5 (r_b / r_A = 0.00473 / 0.0775).
+- **GJ 1132 b K-band point corrected.** The thesis used 0.0526 +/- 0.0039 for the 2.15 um point, which was an incorrect value. `scripts/gj1132b/01_combine_data.py` now uses 0.0610 +/- 0.0075, derived from Southworth et al. (2017), Table 5 (r_b / r_A = 0.00473 / 0.0775). The old central value most likely came from dividing r_b by 0.090, which is the "r_A + r_b" column of their Table 2 (Spitzer row), not r_A; the old error bar could not be reproduced. The new error bar is the error of r_b divided by r_A and does not include the uncertainty of r_A. The figures and results quoted in the thesis were produced with the old value.
 
 Any later change will be added as a new commit and described here. The tag `thesis-submission` always points to the submitted code.
 
